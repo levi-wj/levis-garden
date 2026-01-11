@@ -1,5 +1,4 @@
 body {
-  background-color: #d4f4ff;
   color: black;
   font-family: Georgia;
   margin: auto;
@@ -42,6 +41,24 @@ main {
   padding: 1rem;
   max-width: 60em;
   margin: auto;
+}
+
+.dirt {
+  clip-path: inset(0 round 60px);
+  color: white;
+  /* 1. Define the width of your 'crumble' (e.g., 50px) */
+  border-style: solid;
+  border-width: 15px 0 15px 0;
+  border-color: transparent;
+  /* 2. Source image */
+  border-image-source: url("img/dirt.png");
+  background-image: linear-gradient(to bottom, transparent 15px, #33271d 15px, #392a1f calc(100% - 15px), transparent calc(100% - 15px));
+  /* 3. Slice: Top Right Bottom Left */
+  /* This tells CSS: "The top 50px and bottom 50px are special borders. 
+     Everything between them is the background." */
+  border-image-slice: 15 0 15 0 fill;
+  /* 4. Repeat behavior: 'repeat', 'round', or 'stretch' */
+  border-image-repeat: repeat;
 }
 
 

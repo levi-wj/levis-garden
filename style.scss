@@ -1,5 +1,6 @@
+// sass -w style.scss:style.css
+
 body {
-  background-color: #d4f4ff;
   color: black;
   font-family: Georgia;
   margin: auto;
@@ -47,6 +48,37 @@ main {
   padding: 1rem;
   max-width: 60em;
   margin: auto;
+}
+
+.dirt {
+  // Like border-radius
+  clip-path: inset(0 round 60px);
+
+  color: white;
+  /* 1. Define the width of your 'crumble' (e.g., 50px) */
+  border-style: solid;
+  border-width: 15px 0 15px 0;
+  border-color: transparent;
+  
+  /* 2. Source image */
+  border-image-source: url('img/dirt.png');
+
+  // This covers up the gaps in the background image tiling
+  background-image: linear-gradient(
+      to bottom, 
+      transparent 15px,       /* 0px to 15px: Transparent (shows top crumble) */
+      #33271d 15px,           /* Start Solid Color exactly where crumble ends */
+      #392a1f calc(100% - 15px), /* Keep Solid Color until bottom crumble starts */
+      transparent calc(100% - 15px) /* End transparency */
+    );
+  
+  /* 3. Slice: Top Right Bottom Left */
+  /* This tells CSS: "The top 50px and bottom 50px are special borders. 
+     Everything between them is the background." */
+  border-image-slice: 15 0 15 0 fill;
+  
+  /* 4. Repeat behavior: 'repeat', 'round', or 'stretch' */
+  border-image-repeat: repeat;
 }
 
 
