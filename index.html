@@ -5,29 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Levi's Garden</title>
     <link href="/styles/style.css" rel="stylesheet" type="text/css" media="all">
+    <script src="js/garden-plot.js" defer></script>
   </head>
   <body>
-    <header>
-      <ul>
-        <li><a href="/index.html" class="nav-selected">Home</a></li>
-        <li><a href="/music.html">Music</a></li>
-        <li><a href="/programming.html">Programming</a></li>
-        <li><a href="/thinking.html">Thinking</a></li>
-      </ul>
-    </header>
+    <div class="clouds">
+      <img src="img/cloud.png" alt="cloud">
+    </div>
     <main>
-      <div class="dirt-wrapper">
-        <div class="dirt-content">
-          <div class="dirt-shadow">
-            <h2>Welcome to Levi's Garden!</h2>
-            <p>
-              This is some long and extensive content for my box
-              <br>
-              Blah blah blah
-            </p>
-          </div>
-        </div>
-      </div>
+      <section>
+        <garden-plot>
+          <h2>Welcome to Levi's Garden!</h2>
+          <p>
+            This is some long and extensive content for my box
+            <br>
+            Blah blah blah
+          </p>
+        </garden-plot>
+      </section>
     </main>
     <footer>
 
