@@ -1,0 +1,48 @@
+body {
+  background: #0243AC;
+  background: linear-gradient(180deg, rgb(2, 67, 172) 0%, rgb(2, 73, 183) 17%, rgb(0, 84, 197) 39%, rgb(2, 103, 212) 58%, rgb(38, 144, 231) 79%, rgb(145, 190, 236) 100%);
+  font-family: Georgia;
+  margin: auto;
+}
+
+main {
+  padding: 1rem;
+  max-width: 60em;
+  margin: auto;
+}
+
+.dirt-wrapper {
+  position: relative;
+}
+.dirt-wrapper::before {
+  content: "";
+  background-image: url("/img/grass.png");
+  height: 80px;
+  width: 100%;
+  position: absolute;
+  top: -30px;
+  z-index: -1;
+}
+.dirt-wrapper .dirt-content {
+  background-image: linear-gradient(to bottom, transparent 15px, #33271d 15px, #392a1f calc(100% - 15px), transparent calc(100% - 15px));
+  border-style: solid;
+  border-color: transparent;
+  border-image-source: url("/img/dirt.png");
+  background-origin: border-box;
+  border-width: 20px 0 20px 0;
+  border-image-slice: 20 0 20 0 fill;
+  border-image-repeat: repeat;
+  clip-path: inset(0 round 30px);
+}
+.dirt-wrapper .dirt-content .dirt-shadow {
+  color: white;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.383);
+  margin: 10px 20px;
+  border-radius: 10px;
+  padding: 1em;
+}
+
+
+
+/*# sourceMappingURL=style.css.map */

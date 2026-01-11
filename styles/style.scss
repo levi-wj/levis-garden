@@ -1,0 +1,64 @@
+// sass -w style.scss:style.css
+
+body {
+  // The sky!
+  background: #0243AC;
+  background: linear-gradient(180deg,rgba(2, 67, 172, 1) 0%, rgba(2, 73, 183, 1) 17%, rgba(0, 84, 197, 1) 39%, rgba(2, 103, 212, 1) 58%, rgba(38, 144, 231, 1) 79%, rgba(145, 190, 236, 1) 100%);
+  font-family: Georgia;
+  margin: auto;
+}
+
+main {
+  padding: 1rem;
+  max-width: 60em;
+  margin: auto;
+}
+
+.dirt-wrapper {
+  position: relative;
+
+  // ---------- The grass -------------
+  &::before {
+    content: '';
+    background-image: url('/img/grass.png');
+    height: 80px;
+    width: 100%;
+    position: absolute;
+    top: -30px;
+    z-index: -1;
+  }
+
+  .dirt-content {
+    // This covers up the gaps in the background image tiling
+    background-image: linear-gradient(
+        to bottom, 
+        transparent 15px,       /* 0px to 15px: Transparent (shows top crumble) */
+        #33271d 15px,           /* Start Solid Color exactly where crumble ends */
+        #392a1f calc(100% - 15px), /* Keep Solid Color until bottom crumble starts */
+        transparent calc(100% - 15px) /* End transparency */
+      );
+    
+    border-style: solid;
+    border-color: transparent;
+    border-image-source: url('/img/dirt.png');
+    background-origin: border-box;
+    border-width: 20px 0 20px 0; // Define the width of the 'crumble'
+    border-image-slice: 20 0 20 0 fill;
+    border-image-repeat: repeat;
+    // Like border-radius
+    clip-path: inset(0 round 30px);
+
+    .dirt-shadow {
+      color: white;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.383);
+      margin: 10px 20px;
+      border-radius: 10px;
+      padding: 1em;
+    }
+  }
+}
+
+
+
+/*# sourceMappingURL=style.css.map */
