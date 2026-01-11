@@ -1,34 +1,19 @@
-.plot-wrapper {
+.tree-and-bench {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
   position: relative;
 }
-.plot-wrapper::before {
-  content: "";
-  background-image: url("/img/grass.png");
-  height: 80px;
-  width: 100%;
+.tree-and-bench > .tree {
+  margin-bottom: -15px;
+  z-index: 0;
+  overflow: hidden;
+}
+.tree-and-bench > .bench {
+  margin-bottom: -22px;
+  z-index: 1;
   position: absolute;
-  top: -30px;
-  z-index: -1;
-}
-.plot-wrapper .plot-content {
-  background-color: rgb(65, 45, 30);
-  background-clip: padding-box;
-  border-style: solid;
-  border-color: transparent;
-  border-image-source: url("/img/dirt.png");
-  background-origin: border-box;
-  border-width: 20px 0 20px 0;
-  border-image-slice: 20 0 20 0 fill;
-  border-image-repeat: repeat;
-  clip-path: inset(0 round 50px);
-}
-.plot-wrapper .plot-content .plot-shadow {
-  color: white;
-  text-align: center;
-  background-color: rgba(0, 0, 0, 0.383);
-  margin: 10px 20px;
-  border-radius: 10px;
-  padding: 1em;
+  right: 10vw;
 }
 
 body {
@@ -39,11 +24,45 @@ body {
 }
 
 main {
-  padding: 1rem;
+  padding: 0.5rem;
   max-width: 60em;
   margin: auto;
 }
 
+img.clickable {
+  pointer-events: all;
+  cursor: pointer;
+}
+img.clickable:hover {
+  transform: scale(1.02);
+}
+
+.clouds {
+  /* Absolute positioning as requested */
+  position: absolute;
+  top: 50px; /* Adjust this to move the clouds up or down */
+  left: 0;
+  /* Dimensions */
+  width: 100%;
+  height: 347px; /* The exact height of your image */
+  /* Put it behind other content */
+  z-index: -10;
+  /* The Cloud Image Setup */
+  background-image: url("/img/cloud.png");
+  background-repeat: repeat-x; /* Tiles the image horizontally */
+  background-size: 650px 347px; /* Ensures image stays at correct size */
+  /* The Animation */
+  animation: drift-right 100s linear infinite;
+}
+
+@keyframes drift-right {
+  from {
+    background-position-x: -650px; /* Start one full image width to the left */
+  }
+  to {
+    background-position-x: 0; /* End at zero */
+  }
+}
 
 
 /*# sourceMappingURL=style.css.map */

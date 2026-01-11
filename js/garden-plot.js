@@ -31,9 +31,9 @@ class GardenPlot extends HTMLElement {
           height: 80px;
           width: 100%;
           position: absolute;
-          top: -35px;
-          z-index: -1;
-          pointer-events: none; /* Let clicks pass through the grass */
+          top: -20px;
+          z-index: 20;
+          pointer-events: none;
         }
 
         /* THE DIRT CONTENT */
@@ -51,6 +51,7 @@ class GardenPlot extends HTMLElement {
           border-image-repeat: repeat;
           
           clip-path: inset(0 round 40px);
+          z-index: 21;
         }
 
         /* THE SHADOW BOX (Inner Content) */

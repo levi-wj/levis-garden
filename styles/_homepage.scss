@@ -1,0 +1,19 @@
+.tree-and-bench {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    position: relative;
+
+    > .tree {
+        margin-bottom: -15px;
+        z-index: 0;
+        overflow: hidden;
+    }
+
+    > .bench {
+        margin-bottom: -22px;
+        z-index: 1;
+        position: absolute;
+        right: 10vw;
+    }
+}
