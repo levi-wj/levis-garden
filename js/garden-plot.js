@@ -31,7 +31,7 @@ class GardenPlot extends HTMLElement {
           height: 80px;
           width: 100%;
           position: absolute;
-          top: -20px;
+          top: -15px;
           z-index: 20;
           pointer-events: none;
         }

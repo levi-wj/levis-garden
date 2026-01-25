@@ -16,6 +16,43 @@
   right: 10vw;
 }
 
+.buried-links {
+  display: flex;
+  flex-direction: row;
+}
+
+#diggy-dirt {
+  cursor: url("../img/shovel.png") -20 80, auto;
+}
+#diggy-dirt .diggable {
+  opacity: 0.15;
+  cursor: inherit;
+  filter: brightness(0.92);
+}
+#diggy-dirt .diggable.dug {
+  opacity: 1;
+  cursor: pointer;
+}
+#diggy-dirt .diggable.dug:hover {
+  filter: brightness(1.02);
+}
+#diggy-dirt .diggable:not(.dug):hover {
+  opacity: 0.25;
+}
+
+.dirt-particle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background-image: url("../img/dirt_particle.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 9999;
+}
+
 body {
   background: #0243AC;
   background: linear-gradient(180deg, rgb(2, 67, 172) 0%, rgb(2, 73, 183) 17%, rgb(0, 84, 197) 39%, rgb(2, 103, 212) 58%, rgb(38, 144, 231) 79%, rgb(145, 190, 236) 100%);

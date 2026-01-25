@@ -6,22 +6,26 @@
     <title>Levi's Garden</title>
     <link href="/styles/style.css" rel="stylesheet" type="text/css" media="all">
     <script src="js/garden-plot.js" defer></script>
+    <script src="js/diggables.js" defer></script>
   </head>
   <body>
     <div class="clouds"></div>
     <main>
       <div class="tree-and-bench">
         <img src="img/tree.png" alt="tree" class="tree">
-        <img src="img/bench.png" alt="bench" height="91" class="bench clickable">
+        <img src="img/bench.png" alt="bench" height="91" class="bench">
       </div>
-      <section>
+      <section id="diggy-dirt">
         <garden-plot>
           <h2>Welcome to Levi's Garden!</h2>
           <p>
-            This is some long and extensive content for my box
+            There are many things to be discovered.
             <br>
-            Blah blah blah
+            Feel free to "dig" around.
           </p>
+          <div class="buried-links">
+            <a href="music.html" id="music" class="diggable"><img src="img/cd.png" alt="music" width="80"></a>
+          </div>
         </garden-plot>
       </section>
     </main>

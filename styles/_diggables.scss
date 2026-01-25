@@ -1,0 +1,35 @@
+#diggy-dirt {
+  cursor: url('../img/shovel.png') -20 80, auto;
+
+  .diggable {
+        opacity: .15;
+        cursor: inherit;
+        filter: brightness(0.92);
+
+        &.dug {
+            opacity: 1;
+            cursor: pointer;
+
+            &:hover {
+                filter: brightness(1.02);
+            }
+        }
+
+        &:not(.dug):hover {
+            opacity: .25;
+        }
+    }
+}
+
+.dirt-particle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px; 
+    background-image: url('../img/dirt_particle.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    z-index: 9999;
+}

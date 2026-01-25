@@ -1,0 +1,19 @@
+{
+  "name": "neocities-levis-garden",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "sass -w styles/style.scss:styles/style.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/levi-wj/levis-garden.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/levi-wj/levis-garden/issues"
+  },
+  "homepage": "https://github.com/levi-wj/levis-garden#readme",
+  "description": ""
+}
