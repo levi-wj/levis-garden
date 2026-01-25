@@ -26,7 +26,7 @@ class GardenPlot extends HTMLElement {
         .plot-wrapper::before {
           content: '';
           /* Adjust path if necessary, or use an absolute path */
-          background-image: url('/img/grass.png');
+          background-image: url('/img/grass.webp');
           background-repeat: repeat-x;
           height: 80px;
           width: 100%;
@@ -46,7 +46,7 @@ class GardenPlot extends HTMLElement {
           border-color: transparent;
           border-width: 20px 0 20px 0;
           
-          border-image-source: url('/img/dirt.png');
+          border-image-source: url('/img/dirt.webp');
           border-image-slice: 20 0 20 0 fill;
           border-image-repeat: repeat;
           

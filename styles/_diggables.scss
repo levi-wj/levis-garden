@@ -1,5 +1,5 @@
 .diggy-dirt {
-  cursor: url('../img/shovel.png') -20 80, auto;
+  cursor: url('../img/shovel.webp') -20 80, auto;
 
   .diggable {
         opacity: .15;
@@ -27,7 +27,7 @@
     left: 0;
     width: 8px;
     height: 8px; 
-    background-image: url('../img/dirt_particle.png');
+    background-image: url('../img/dirt_particle.webp');
     background-size: contain;
     background-repeat: no-repeat;
     pointer-events: none;

@@ -38,7 +38,7 @@
 }
 
 .diggy-dirt {
-  cursor: url("../img/shovel.png") -20 80, auto;
+  cursor: url("../img/shovel.webp") -20 80, auto;
 }
 .diggy-dirt .diggable {
   opacity: 0.15;
@@ -62,7 +62,7 @@
   left: 0;
   width: 8px;
   height: 8px;
-  background-image: url("../img/dirt_particle.png");
+  background-image: url("../img/dirt_particle.webp");
   background-size: contain;
   background-repeat: no-repeat;
   pointer-events: none;
@@ -101,7 +101,7 @@ img.clickable:hover {
   /* Put it behind other content */
   z-index: -10;
   /* The Cloud Image Setup */
-  background-image: url("/img/cloud.png");
+  background-image: url("/img/cloud.webp");
   background-repeat: repeat-x; /* Tiles the image horizontally */
   background-size: 650px 347px; /* Ensures image stays at correct size */
   /* The Animation */
