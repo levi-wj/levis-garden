@@ -16,27 +16,43 @@
   right: 10vw;
 }
 
+.diggy-dirt {
+  margin-bottom: 5em;
+}
+
 .buried-links {
   display: flex;
   flex-direction: row;
+  justify-content: space-around;
+  margin-top: 5em;
+  margin-bottom: 3em;
+}
+.buried-links > a:nth-child(1) {
+  transform: rotate(-5deg);
+}
+.buried-links > a:nth-child(2) {
+  transform: rotate(4deg);
+}
+.buried-links > a:nth-child(3) {
+  transform: rotate(-3deg);
 }
 
-#diggy-dirt {
+.diggy-dirt {
   cursor: url("../img/shovel.png") -20 80, auto;
 }
-#diggy-dirt .diggable {
+.diggy-dirt .diggable {
   opacity: 0.15;
   cursor: inherit;
   filter: brightness(0.92);
 }
-#diggy-dirt .diggable.dug {
+.diggy-dirt .diggable.dug {
   opacity: 1;
   cursor: pointer;
 }
-#diggy-dirt .diggable.dug:hover {
+.diggy-dirt .diggable.dug:hover {
   filter: brightness(1.02);
 }
-#diggy-dirt .diggable:not(.dug):hover {
+.diggy-dirt .diggable:not(.dug):hover {
   opacity: 0.25;
 }
 

@@ -18,7 +18,24 @@
     }
 }
 
+.diggy-dirt {
+    margin-bottom: 5em;
+}
+
 .buried-links {
     display: flex;
     flex-direction: row;
+    justify-content: space-around;
+    margin-top: 5em;
+    margin-bottom: 3em;
+
+    > a:nth-child(1) {
+        transform: rotate(-5deg);
+    }
+    > a:nth-child(2) {
+        transform: rotate(4deg);
+    }
+    > a:nth-child(3) {
+        transform: rotate(-3deg);
+    }
 }
